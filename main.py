@@ -1,7 +1,8 @@
 #!/usr/bin/python
 import os
 import errno
-from re import T
+import re
+pattern = re.compile(r"\w+", re.ASCII)
 from shutil import rmtree
 import gi
 import urllib.request
